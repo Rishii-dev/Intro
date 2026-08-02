@@ -69,7 +69,7 @@ class Java Full Stack Developer:
 ### 🧭 Form Extraction 
 End-to-end computer vision system auditing shelf compliance from a single image — detection, SKU classification, counting, and planogram verification.
 
-**Tech:** PyTorch, YOLOv8, OpenCV, FastAPI, MongoDB, React, Docker
+**Tech:** PyTorch, FastAPI, MongoDB, React, Docker
 
 </td>
 </tr>
